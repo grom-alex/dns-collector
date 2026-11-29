@@ -82,11 +82,13 @@ dns-collector/                          # repository root
 │   ├── DB_MONITORING_REPORT.md         # 24h pre-optimization results
 │   ├── DB_MONITORING_REPORT_2.9.0.md   # 24h results after 2.9.0 + stage 2 plan
 │   ├── DB_MONITORING_REPORT_2.9.1.md   # 24h results after 2.9.1 (index cleanup)
+│   ├── DB_MONITORING_REPORT_2.9.3.md   # 2.9.3 regression analysis (IP upsert)
 │   └── baseline/
 │       ├── 2026-11-23/                 # baseline raw metrics
 │       ├── 2026-11-24/                 # pre-optimization 24h raw metrics
 │       ├── 2026-11-25/                 # 2.9.0 24h raw metrics + analysis.json
-│       └── 2026-11-26/                 # 2.9.1 24h raw metrics + analysis.json
+│       ├── 2026-11-26/                 # 2.9.1 24h raw metrics + analysis.json
+│       └── 2026-11-27/                 # 2.9.3 regression 24h data + analysis.json
 │
 ├── scripts/
 │   ├── pg_monitor_24h.sh               # 24h PostgreSQL/collector sampler
