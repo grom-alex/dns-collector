@@ -1,0 +1,1563 @@
+{
+  "data_dir": "/Users/grom_a/Projects/dns-collector/docs/baseline/2026-11-27/2026-11-26",
+  "window": {
+    "start": "2026-11-26T10:20:30Z",
+    "end": "2026-11-27T10:19:06Z",
+    "hours": 23.976666666666667,
+    "samples": 286,
+    "pgss_rows": 130995
+  },
+  "system": {
+    "checkpoints_timed": {
+      "delta": 288.0,
+      "per_day": 288.2802724871403,
+      "per_sec": 0.00333657722786042
+    },
+    "checkpoints_req": {
+      "delta": 1.0,
+      "per_day": 1.000973168358126,
+      "per_sec": 1.158533759673757e-05
+    },
+    "checkpoint_write_time": {
+      "delta": 77253590.0,
+      "per_day": 77328770.74933964,
+      "per_sec": 895.0089207099495
+    },
+    "checkpoint_sync_time": {
+      "delta": 7364.0,
+      "per_day": 7371.16641178924,
+      "per_sec": 0.08531442606237545
+    },
+    "buffers_checkpoint": {
+      "delta": 1114066.0,
+      "per_day": 1115150.173780064,
+      "per_sec": 12.906830715047036
+    },
+    "buffers_clean": {
+      "delta": 45206.0,
+      "per_day": 45249.99304879744,
+      "per_sec": 0.5237267713981185
+    },
+    "buffers_backend": {
+      "delta": 40713.0,
+      "per_day": 40752.62060336438,
+      "per_sec": 0.47167384957597663
+    },
+    "buffers_alloc": {
+      "delta": 334291.0,
+      "per_day": 334616.3214236063,
+      "per_sec": 3.8728740905509986
+    },
+    "wal_records": {
+      "delta": 7779072.0,
+      "per_day": 7786642.346725984,
+      "per_sec": 90.12317530932852
+    },
+    "wal_fpi": {
+      "delta": 1290567.0,
+      "per_day": 1291822.9389684417,
+      "per_sec": 14.951654386208814
+    },
+    "wal_bytes": {
+      "delta": 8080372750.0,
+      "per_day": 8088236313.082163,
+      "per_sec": 93613.84621622875
+    },
+    "wal_buffers_full": {
+      "delta": 14808.0,
+      "per_day": 14822.41067704713,
+      "per_sec": 0.17155567913248992
+    },
+    "wal_write": {
+      "delta": 1154509.0,
+      "per_day": 1155632.5316279717,
+      "per_sec": 13.375376523471894
+    },
+    "wal_sync": {
+      "delta": 1138154.0,
+      "per_day": 1139261.6154594745,
+      "per_sec": 13.18589832707725
+    },
+    "blks_read": {
+      "delta": 1676314.0,
+      "per_day": 1677945.3357430834,
+      "per_sec": 19.42066360813754
+    },
+    "blks_hit": {
+      "delta": 104344149.0,
+      "per_day": 104445693.42416239,
+      "per_sec": 1208.8621924092868
+    },
+    "xact_commit": {
+      "delta": 2599002.0,
+      "per_day": 2601531.266509106,
+      "per_sec": 30.110315584596137
+    },
+    "xact_rollback": {
+      "delta": 29.0,
+      "per_day": 29.028221882385655,
+      "per_sec": 0.0003359747903053895
+    },
+    "tup_inserted": {
+      "delta": 556999.0,
+      "per_day": 557541.0538023078,
+      "per_sec": 6.453021456045229
+    },
+    "tup_updated": {
+      "delta": 983027.0,
+      "per_day": 983983.6507715834,
+      "per_sec": 11.388699661708142
+    },
+    "tup_deleted": {
+      "delta": 458742.0,
+      "per_day": 459188.4331989434,
+      "per_sec": 5.314680939802586
+    },
+    "pgss_dealloc": {
+      "delta": 0.0,
+      "per_day": 0.0,
+      "per_sec": 0.0
+    }
+  },
+  "buffers": {
+    "total": 1199985.0,
+    "gb": 9.83027712,
+    "gb_day": 9.839843634644794
+  },
+  "checkpoint_write_pct": 89.50089207099495,
+  "cache_hit_pct": 98.4188769294471,
+  "tables": {
+    "domain_stat_2027_01": {
+      "first": "2026-11-26T10:20:30Z",
+      "last": "2026-11-27T10:19:06Z",
+      "n_live_tup": 0.0,
+      "n_dead_tup": 0.0,
+      "ins": 0.0,
+      "upd": 0.0,
+      "hot": 0.0,
+      "del": 0.0,
+      "upd_per_day": 0.0,
+      "del_per_day": 0.0,
+      "hot_pct": 0,
+      "autovacuum_count": 0.0
+    },
+    "schema_migrations": {
+      "first": "2026-11-26T10:20:30Z",
+      "last": "2026-11-27T10:19:06Z",
+      "n_live_tup": 1.0,
+      "n_dead_tup": 1.0,
+      "ins": 0.0,
+      "upd": 0.0,
+      "hot": 0.0,
+      "del": 0.0,
+      "upd_per_day": 0.0,
+      "del_per_day": 0.0,
+      "hot_pct": 0,
+      "autovacuum_count": 0.0
+    },
+    "domain_stat_2027_10": {
+      "first": "2026-11-26T10:20:30Z",
+      "last": "2026-11-27T10:19:06Z",
+      "n_live_tup": 0.0,
+      "n_dead_tup": 0.0,
+      "ins": 0.0,
+      "upd": 0.0,
+      "hot": 0.0,
+      "del": 0.0,
+      "upd_per_day": 0.0,
+      "del_per_day": 0.0,
+      "hot_pct": 0,
+      "autovacuum_count": 0.0
+    },
+    "domain_stat": {
+      "first": "2026-11-26T10:20:30Z",
+      "last": "2026-11-27T10:19:06Z",
+      "n_live_tup": 0.0,
+      "n_dead_tup": 0.0,
+      "ins": 0.0,
+      "upd": 0.0,
+      "hot": 0.0,
+      "del": 0.0,
+      "upd_per_day": 0.0,
+      "del_per_day": 0.0,
+      "hot_pct": 0,
+      "autovacuum_count": 0.0
+    },
+    "domain_stat_2027_05": {
+      "first": "2026-11-26T10:20:30Z",
+      "last": "2026-11-27T10:19:06Z",
+      "n_live_tup": 0.0,
+      "n_dead_tup": 0.0,
+      "ins": 0.0,
+      "upd": 0.0,
+      "hot": 0.0,
+      "del": 0.0,
+      "upd_per_day": 0.0,
+      "del_per_day": 0.0,
+      "hot_pct": 0,
+      "autovacuum_count": 0.0
+    },
+    "domain_stat_2026_11": {
+      "first": "2026-11-26T10:20:30Z",
+      "last": "2026-11-27T10:19:06Z",
+      "n_live_tup": 3286754.0,
+      "n_dead_tup": 434411.0,
+      "ins": 512669.0,
+      "upd": 0.0,
+      "hot": 0.0,
+      "del": 417624.0,
+      "upd_per_day": 0.0,
+      "del_per_day": 418030.418462394,
+      "hot_pct": 0,
+      "autovacuum_count": 1.0
+    },
+    "domain_stat_2027_02": {
+      "first": "2026-11-26T10:20:30Z",
+      "last": "2026-11-27T10:19:06Z",
+      "n_live_tup": 0.0,
+      "n_dead_tup": 0.0,
+      "ins": 0.0,
+      "upd": 0.0,
+      "hot": 0.0,
+      "del": 0.0,
+      "upd_per_day": 0.0,
+      "del_per_day": 0.0,
+      "hot_pct": 0,
+      "autovacuum_count": 0.0
+    },
+    "domain_stat_2027_04": {
+      "first": "2026-11-26T10:20:30Z",
+      "last": "2026-11-27T10:19:06Z",
+      "n_live_tup": 0.0,
+      "n_dead_tup": 0.0,
+      "ins": 0.0,
+      "upd": 0.0,
+      "hot": 0.0,
+      "del": 0.0,
+      "upd_per_day": 0.0,
+      "del_per_day": 0.0,
+      "hot_pct": 0,
+      "autovacuum_count": 0.0
+    },
+    "domain_stat_2027_09": {
+      "first": "2026-11-26T10:20:30Z",
+      "last": "2026-11-27T10:19:06Z",
+      "n_live_tup": 0.0,
+      "n_dead_tup": 0.0,
+      "ins": 0.0,
+      "upd": 0.0,
+      "hot": 0.0,
+      "del": 0.0,
+      "upd_per_day": 0.0,
+      "del_per_day": 0.0,
+      "hot_pct": 0,
+      "autovacuum_count": 0.0
+    },
+    "domain": {
+      "first": "2026-11-26T10:20:30Z",
+      "last": "2026-11-27T10:19:06Z",
+      "n_live_tup": 16665.0,
+      "n_dead_tup": 1468.0,
+      "ins": 630.0,
+      "upd": 835798.0,
+      "hot": 835797.0,
+      "del": 260.0,
+      "upd_per_day": 836611.372167385,
+      "del_per_day": 260.2530237731127,
+      "hot_pct": 99.99988035386541,
+      "autovacuum_count": 4000.0
+    },
+    "domain_stat_2026_12": {
+      "first": "2026-11-26T10:20:30Z",
+      "last": "2026-11-27T10:19:06Z",
+      "n_live_tup": 0.0,
+      "n_dead_tup": 0.0,
+      "ins": 0.0,
+      "upd": 0.0,
+      "hot": 0.0,
+      "del": 0.0,
+      "upd_per_day": 0.0,
+      "del_per_day": 0.0,
+      "hot_pct": 0,
+      "autovacuum_count": 0.0
+    },
+    "domain_stat_2027_07": {
+      "first": "2026-11-26T10:20:30Z",
+      "last": "2026-11-27T10:19:06Z",
+      "n_live_tup": 0.0,
+      "n_dead_tup": 0.0,
+      "ins": 0.0,
+      "upd": 0.0,
+      "hot": 0.0,
+      "del": 0.0,
+      "upd_per_day": 0.0,
+      "del_per_day": 0.0,
+      "hot_pct": 0,
+      "autovacuum_count": 0.0
+    },
+    "domain_stat_2027_03": {
+      "first": "2026-11-26T10:20:30Z",
+      "last": "2026-11-27T10:19:06Z",
+      "n_live_tup": 0.0,
+      "n_dead_tup": 0.0,
+      "ins": 0.0,
+      "upd": 0.0,
+      "hot": 0.0,
+      "del": 0.0,
+      "upd_per_day": 0.0,
+      "del_per_day": 0.0,
+      "hot_pct": 0,
+      "autovacuum_count": 0.0
+    },
+    "domain_stat_2027_06": {
+      "first": "2026-11-26T10:20:30Z",
+      "last": "2026-11-27T10:19:06Z",
+      "n_live_tup": 0.0,
+      "n_dead_tup": 0.0,
+      "ins": 0.0,
+      "upd": 0.0,
+      "hot": 0.0,
+      "del": 0.0,
+      "upd_per_day": 0.0,
+      "del_per_day": 0.0,
+      "hot_pct": 0,
+      "autovacuum_count": 0.0
+    },
+    "domain_stat_2027_08": {
+      "first": "2026-11-26T10:20:30Z",
+      "last": "2026-11-27T10:19:06Z",
+      "n_live_tup": 0.0,
+      "n_dead_tup": 0.0,
+      "ins": 0.0,
+      "upd": 0.0,
+      "hot": 0.0,
+      "del": 0.0,
+      "upd_per_day": 0.0,
+      "del_per_day": 0.0,
+      "hot_pct": 0,
+      "autovacuum_count": 0.0
+    },
+    "domain_stat_2027_11": {
+      "first": "2026-11-26T10:20:30Z",
+      "last": "2026-11-27T10:19:06Z",
+      "n_live_tup": 0.0,
+      "n_dead_tup": 0.0,
+      "ins": 0.0,
+      "upd": 0.0,
+      "hot": 0.0,
+      "del": 0.0,
+      "upd_per_day": 0.0,
+      "del_per_day": 0.0,
+      "hot_pct": 0,
+      "autovacuum_count": 0.0
+    },
+    "ip": {
+      "first": "2026-11-26T10:20:30Z",
+      "last": "2026-11-27T10:19:06Z",
+      "n_live_tup": 443409.0,
+      "n_dead_tup": 38556.0,
+      "ins": 42965.0,
+      "upd": 144646.0,
+      "hot": 144644.0,
+      "del": 40123.0,
+      "upd_per_day": 144786.76491032948,
+      "del_per_day": 40162.04643403309,
+      "hot_pct": 99.99861731399416,
+      "autovacuum_count": 254.0
+    }
+  },
+  "disk": {
+    "sdb1": {
+      "written_gb": 28.299431936,
+      "read_gb": 0.43247616,
+      "written_gb_day": 28.326972047713056,
+      "read_gb_day": 0.43289703211455577,
+      "write_mb_s": 0.3278584727744567,
+      "read_mb_s": 0.0050103823161406925
+    },
+    "sda1": {
+      "written_gb": 1.561247744,
+      "read_gb": 0.018849792,
+      "written_gb_day": 1.5627671009036566,
+      "read_gb_day": 0.018868136021131656,
+      "write_mb_s": 0.018087582186384912,
+      "read_mb_s": 0.00021838120394828306
+    }
+  },
+  "io": {
+    "autovacuum launcher|relation|bulkread": {
+      "reads": 0.0,
+      "read_time_ms": 0.0,
+      "writes": 0.0,
+      "write_time_ms": 0.0,
+      "writebacks": 0.0,
+      "extends": 0.0,
+      "fsyncs": 0.0
+    },
+    "autovacuum launcher|relation|normal": {
+      "reads": 0.0,
+      "read_time_ms": 0.0,
+      "writes": 0.0,
+      "write_time_ms": 0.0,
+      "writebacks": 0.0,
+      "extends": 0.0,
+      "fsyncs": 0.0
+    },
+    "autovacuum worker|relation|bulkread": {
+      "reads": 0.0,
+      "read_time_ms": 0.0,
+      "writes": 0.0,
+      "write_time_ms": 0.0,
+      "writebacks": 0.0,
+      "extends": 0.0,
+      "fsyncs": 0.0
+    },
+    "autovacuum worker|relation|normal": {
+      "reads": 1127.0,
+      "read_time_ms": 91.544,
+      "writes": 0.0,
+      "write_time_ms": 0.0,
+      "writebacks": 0.0,
+      "extends": 20.0,
+      "fsyncs": 0.0
+    },
+    "autovacuum worker|relation|vacuum": {
+      "reads": 128489.0,
+      "read_time_ms": 1341.9850000000001,
+      "writes": 21557.0,
+      "write_time_ms": 94.57300000000001,
+      "writebacks": 0.0,
+      "extends": 0.0,
+      "fsyncs": 0.0
+    },
+    "client backend|relation|bulkread": {
+      "reads": 547440.0,
+      "read_time_ms": 842.682,
+      "writes": 343.0,
+      "write_time_ms": 1.744,
+      "writebacks": 0.0,
+      "extends": 0.0,
+      "fsyncs": 0.0
+    },
+    "client backend|relation|bulkwrite": {
+      "reads": 0.0,
+      "read_time_ms": 0.0,
+      "writes": 0.0,
+      "write_time_ms": 0.0,
+      "writebacks": 0.0,
+      "extends": 0.0,
+      "fsyncs": 0.0
+    },
+    "client backend|relation|normal": {
+      "reads": 288363.0,
+      "read_time_ms": 5270.727,
+      "writes": 4915.0,
+      "write_time_ms": 21.251,
+      "writebacks": 0.0,
+      "extends": 13825.0,
+      "fsyncs": 0.0
+    },
+    "client backend|relation|vacuum": {
+      "reads": 0.0,
+      "read_time_ms": 0.0,
+      "writes": 0.0,
+      "write_time_ms": 0.0,
+      "writebacks": 0.0,
+      "extends": 0.0,
+      "fsyncs": 0.0
+    },
+    "client backend|temp relation|normal": {
+      "reads": 0.0,
+      "read_time_ms": 0.0,
+      "writes": 0.0,
+      "write_time_ms": 0.0,
+      "writebacks": 0.0,
+      "extends": 0.0,
+      "fsyncs": 0.0
+    },
+    "background worker|relation|bulkread": {
+      "reads": 705512.0,
+      "read_time_ms": 1052.778,
+      "writes": 28.0,
+      "write_time_ms": 0.156,
+      "writebacks": 0.0,
+      "extends": 0.0,
+      "fsyncs": 0.0
+    },
+    "background worker|relation|bulkwrite": {
+      "reads": 0.0,
+      "read_time_ms": 0.0,
+      "writes": 0.0,
+      "write_time_ms": 0.0,
+      "writebacks": 0.0,
+      "extends": 0.0,
+      "fsyncs": 0.0
+    },
+    "background worker|relation|normal": {
+      "reads": 5406.0,
+      "read_time_ms": 16.106,
+      "writes": 18.0,
+      "write_time_ms": 0.161,
+      "writebacks": 0.0,
+      "extends": 0.0,
+      "fsyncs": 0.0
+    },
+    "background worker|relation|vacuum": {
+      "reads": 0.0,
+      "read_time_ms": 0.0,
+      "writes": 0.0,
+      "write_time_ms": 0.0,
+      "writebacks": 0.0,
+      "extends": 0.0,
+      "fsyncs": 0.0
+    },
+    "background worker|temp relation|normal": {
+      "reads": 0.0,
+      "read_time_ms": 0.0,
+      "writes": 0.0,
+      "write_time_ms": 0.0,
+      "writebacks": 0.0,
+      "extends": 0.0,
+      "fsyncs": 0.0
+    },
+    "background writer|relation|normal": {
+      "reads": 0.0,
+      "read_time_ms": 0.0,
+      "writes": 45206.0,
+      "write_time_ms": 334.689,
+      "writebacks": 45184.0,
+      "extends": 0.0,
+      "fsyncs": 0.0
+    },
+    "checkpointer|relation|normal": {
+      "reads": 0.0,
+      "read_time_ms": 0.0,
+      "writes": 1114064.0,
+      "write_time_ms": 12691.677,
+      "writebacks": 1114052.0,
+      "extends": 0.0,
+      "fsyncs": 6133.0
+    },
+    "standalone backend|relation|bulkread": {
+      "reads": 0.0,
+      "read_time_ms": 0.0,
+      "writes": 0.0,
+      "write_time_ms": 0.0,
+      "writebacks": 0.0,
+      "extends": 0.0,
+      "fsyncs": 0.0
+    },
+    "standalone backend|relation|bulkwrite": {
+      "reads": 0.0,
+      "read_time_ms": 0.0,
+      "writes": 0.0,
+      "write_time_ms": 0.0,
+      "writebacks": 0.0,
+      "extends": 0.0,
+      "fsyncs": 0.0
+    },
+    "standalone backend|relation|normal": {
+      "reads": 0.0,
+      "read_time_ms": 0.0,
+      "writes": 0.0,
+      "write_time_ms": 0.0,
+      "writebacks": 0.0,
+      "extends": 0.0,
+      "fsyncs": 0.0
+    },
+    "standalone backend|relation|vacuum": {
+      "reads": 0.0,
+      "read_time_ms": 0.0,
+      "writes": 0.0,
+      "write_time_ms": 0.0,
+      "writebacks": 0.0,
+      "extends": 0.0,
+      "fsyncs": 0.0
+    },
+    "startup|relation|bulkread": {
+      "reads": 0.0,
+      "read_time_ms": 0.0,
+      "writes": 0.0,
+      "write_time_ms": 0.0,
+      "writebacks": 0.0,
+      "extends": 0.0,
+      "fsyncs": 0.0
+    },
+    "startup|relation|bulkwrite": {
+      "reads": 0.0,
+      "read_time_ms": 0.0,
+      "writes": 0.0,
+      "write_time_ms": 0.0,
+      "writebacks": 0.0,
+      "extends": 0.0,
+      "fsyncs": 0.0
+    },
+    "startup|relation|normal": {
+      "reads": 0.0,
+      "read_time_ms": 0.0,
+      "writes": 0.0,
+      "write_time_ms": 0.0,
+      "writebacks": 0.0,
+      "extends": 0.0,
+      "fsyncs": 0.0
+    },
+    "startup|relation|vacuum": {
+      "reads": 0.0,
+      "read_time_ms": 0.0,
+      "writes": 0.0,
+      "write_time_ms": 0.0,
+      "writebacks": 0.0,
+      "extends": 0.0,
+      "fsyncs": 0.0
+    },
+    "walsender|relation|bulkread": {
+      "reads": 0.0,
+      "read_time_ms": 0.0,
+      "writes": 0.0,
+      "write_time_ms": 0.0,
+      "writebacks": 0.0,
+      "extends": 0.0,
+      "fsyncs": 0.0
+    },
+    "walsender|relation|bulkwrite": {
+      "reads": 0.0,
+      "read_time_ms": 0.0,
+      "writes": 0.0,
+      "write_time_ms": 0.0,
+      "writebacks": 0.0,
+      "extends": 0.0,
+      "fsyncs": 0.0
+    },
+    "walsender|relation|normal": {
+      "reads": 0.0,
+      "read_time_ms": 0.0,
+      "writes": 0.0,
+      "write_time_ms": 0.0,
+      "writebacks": 0.0,
+      "extends": 0.0,
+      "fsyncs": 0.0
+    },
+    "walsender|relation|vacuum": {
+      "reads": 0.0,
+      "read_time_ms": 0.0,
+      "writes": 0.0,
+      "write_time_ms": 0.0,
+      "writebacks": 0.0,
+      "extends": 0.0,
+      "fsyncs": 0.0
+    },
+    "walsender|temp relation|normal": {
+      "reads": 0.0,
+      "read_time_ms": 0.0,
+      "writes": 0.0,
+      "write_time_ms": 0.0,
+      "writebacks": 0.0,
+      "extends": 0.0,
+      "fsyncs": 0.0
+    }
+  },
+  "pgss": {
+    "queries": 888,
+    "calls_sum": 3400318.0,
+    "wal_sum": 7846604648.0,
+    "top_wal": [
+      {
+        "queryid": "-2292466065180069732",
+        "calls": 871398.0,
+        "wal_bytes": 5389662561.0,
+        "wal_per_call": 6185.075661178933,
+        "total_exec_time_ms": 102545.72000800086,
+        "mean_exec_time_ms": 0.11767954483255741,
+        "first_ts": "2026-11-26T10:25:33Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "INSERT INTO ip (domain_id, ip, type, time) SELECT $1, unnest($2::text[]), $3, $4::timestamp ON CONFLICT (domain_id, ip) DO UPDATE SET time = EXCLUDED.time WHERE ip.time < EXCLUDED.time - make_interval(secs => $5)"
+      },
+      {
+        "queryid": "-8538667461305375314",
+        "calls": 56011.0,
+        "wal_bytes": 1212399480.0,
+        "wal_per_call": 21645.73887272143,
+        "total_exec_time_ms": 12664.91265000009,
+        "mean_exec_time_ms": 0.22611473906911303,
+        "first_ts": "2026-11-26T10:25:33Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "INSERT INTO domain_stat (domain, client_ip, rtype, timestamp) SELECT * FROM unnest($1::text[], $2::text[], $3::text[], $4::timestamp[])"
+      },
+      {
+        "queryid": "-3392979917349033957",
+        "calls": 23.0,
+        "wal_bytes": 422896968.0,
+        "wal_per_call": 18386824.695652176,
+        "total_exec_time_ms": 1306.925881,
+        "mean_exec_time_ms": 56.82286439130434,
+        "first_ts": "2026-11-26T11:16:02Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "DELETE FROM domain_stat WHERE timestamp < $1"
+      },
+      {
+        "queryid": "-2889759745800607483",
+        "calls": 717000.0,
+        "wal_bytes": 302295619.0,
+        "wal_per_call": 421.6117419804742,
+        "total_exec_time_ms": 37280.060500000836,
+        "mean_exec_time_ms": 0.051994505578801725,
+        "first_ts": "2026-11-26T10:25:33Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "UPDATE domain SET resolv_count = CASE WHEN resolv_count >= max_resolv - $3 THEN CAST(max_resolv * $4 / $5 AS INTEGER) ELSE resolv_count + $6 END, last_resolv_time = $1 WHERE id = $2"
+      },
+      {
+        "queryid": "-3540699302104881106",
+        "calls": 717.0,
+        "wal_bytes": 220382306.0,
+        "wal_per_call": 307367.2329149233,
+        "total_exec_time_ms": 2580.9394520000033,
+        "mean_exec_time_ms": 3.599636613668066,
+        "first_ts": "2026-11-26T10:25:33Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "SELECT id, domain, time_insert, resolv_count, max_resolv, last_resolv_time, last_seen FROM domain WHERE resolv_count < max_resolv OR (resolv_count >= max_resolv AND last_resolv_time < $1) ORDER BY last_resolv_time ASC LIMIT $2"
+      },
+      {
+        "queryid": "-6199310323040239320",
+        "calls": 287.0,
+        "wal_bytes": 119224840.0,
+        "wal_per_call": 415417.56097560975,
+        "total_exec_time_ms": 7953.583941000001,
+        "mean_exec_time_ms": 27.712836031358886,
+        "first_ts": "2026-11-26T10:25:33Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "SELECT COUNT(*) FROM ip"
+      },
+      {
+        "queryid": "-3824966847829633169",
+        "calls": 1434.0,
+        "wal_bytes": 76394501.0,
+        "wal_per_call": 53273.71059972106,
+        "total_exec_time_ms": 792.8699039999985,
+        "mean_exec_time_ms": 0.5529078828451872,
+        "first_ts": "2026-11-26T10:25:33Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "UPDATE domain d SET last_seen = v.ts FROM (SELECT * FROM unnest($1::bigint[], $2::timestamp[]) AS v(id, ts)) v WHERE d.id = v.id AND (d.last_seen IS NULL OR d.last_seen < v.ts - make_interval(secs => $3))"
+      },
+      {
+        "queryid": "-243670337831077886",
+        "calls": 23.0,
+        "wal_bytes": 72321796.0,
+        "wal_per_call": 3144425.913043478,
+        "total_exec_time_ms": 1313.2005020000004,
+        "mean_exec_time_ms": 57.09567400000002,
+        "first_ts": "2026-11-26T11:16:02Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "DELETE FROM ip WHERE time < $1 AND domain_id IN ( SELECT id FROM domain WHERE last_seen >= $1 )"
+      },
+      {
+        "queryid": "-8666136926763094110",
+        "calls": 23.0,
+        "wal_bytes": 19764960.0,
+        "wal_per_call": 859346.0869565217,
+        "total_exec_time_ms": 56.291410000000006,
+        "mean_exec_time_ms": 2.4474526086956523,
+        "first_ts": "2026-11-26T11:16:02Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "DELETE FROM ip WHERE domain_id IN ( SELECT id FROM domain WHERE last_seen IS NOT NULL AND last_seen < $1 )"
+      },
+      {
+        "queryid": "5671446838281400468",
+        "calls": 5170.0,
+        "wal_bytes": 6630996.0,
+        "wal_per_call": 1282.5911025145067,
+        "total_exec_time_ms": 1872.9899550000023,
+        "mean_exec_time_ms": 0.362280455512573,
+        "first_ts": "2026-11-26T10:25:33Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "INSERT INTO domain (domain, time_insert, resolv_count, max_resolv, last_resolv_time, last_seen) VALUES ($1, $2, $6, $3, $4, $5) ON CONFLICT (domain) DO NOTHING RETURNING id, domain, time_insert, resolv_count, max_resolv, last_resolv_time, last_seen"
+      },
+      {
+        "queryid": "-282526941459313815",
+        "calls": 287.0,
+        "wal_bytes": 4517986.0,
+        "wal_per_call": 15742.11149825784,
+        "total_exec_time_ms": 499.2391079999998,
+        "mean_exec_time_ms": 1.7395090871080132,
+        "first_ts": "2026-11-26T10:25:33Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "SELECT COUNT(*) FROM domain"
+      },
+      {
+        "queryid": "-3203277695778702346",
+        "calls": 4572.0,
+        "wal_bytes": 57090.0,
+        "wal_per_call": 12.486876640419947,
+        "total_exec_time_ms": 84.556125,
+        "mean_exec_time_ms": 0.018494340551181102,
+        "first_ts": "2026-11-26T10:25:33Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "SELECT id, domain, time_insert, resolv_count, max_resolv, last_resolv_time, last_seen FROM domain WHERE domain = $1"
+      },
+      {
+        "queryid": "-6826981711843330272",
+        "calls": 23.0,
+        "wal_bytes": 39144.0,
+        "wal_per_call": 1701.9130434782608,
+        "total_exec_time_ms": 38.22655800000001,
+        "mean_exec_time_ms": 1.6620242608695657,
+        "first_ts": "2026-11-26T11:16:02Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "DELETE FROM domain WHERE last_seen IS NOT NULL AND last_seen < $1"
+      },
+      {
+        "queryid": "-1324618930028755504",
+        "calls": 3.0,
+        "wal_bytes": 16401.0,
+        "wal_per_call": 5467.0,
+        "total_exec_time_ms": 661.94879,
+        "mean_exec_time_ms": 220.64959666666667,
+        "first_ts": "2026-11-27T00:38:37Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "SELECT DISTINCT domain FROM domain WHERE domain ~ $1 ORDER BY domain"
+      },
+      {
+        "queryid": "2344227130753548125",
+        "calls": 0.0,
+        "wal_bytes": 0.0,
+        "wal_per_call": 0,
+        "total_exec_time_ms": 0.0,
+        "mean_exec_time_ms": 0,
+        "first_ts": "2026-11-26T10:20:30Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "SELECT pg_stat_reset_shared($1)"
+      },
+      {
+        "queryid": "8315322574555789665",
+        "calls": 0.0,
+        "wal_bytes": 0.0,
+        "wal_per_call": 0,
+        "total_exec_time_ms": 0.0,
+        "mean_exec_time_ms": 0,
+        "first_ts": "2026-11-26T10:20:30Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "SELECT pg_stat_statements_reset()"
+      },
+      {
+        "queryid": "5192118221101375148",
+        "calls": 0.0,
+        "wal_bytes": 0.0,
+        "wal_per_call": 0,
+        "total_exec_time_ms": 0.0,
+        "mean_exec_time_ms": 0,
+        "first_ts": "2026-11-26T10:25:33Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "COPY (SELECT '2026-11-26T10:20:30Z'::text AS ts, backend_type, object, context, reads, read_time, writes, write_time, writebacks, extends, hits, evictions, reuses, fsyncs FROM pg_stat_io) TO STDOUT WITH CSV"
+      },
+      {
+        "queryid": "-8787852492368788923",
+        "calls": 0.0,
+        "wal_bytes": 0.0,
+        "wal_per_call": 0,
+        "total_exec_time_ms": 0.0,
+        "mean_exec_time_ms": 0,
+        "first_ts": "2026-11-26T10:25:33Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "COPY (SELECT '2026-11-26T10:20:30Z'::text AS ts, backend_type, object, context, reads, read_time, writes, write_time, writebacks, extends, hits, evictions, reuses, fsyncs FROM pg_stat_io WHERE false) TO STDOUT WITH CSV HEADER"
+      },
+      {
+        "queryid": "-6079852339947012059",
+        "calls": 0.0,
+        "wal_bytes": 0.0,
+        "wal_per_call": 0,
+        "total_exec_time_ms": 0.0,
+        "mean_exec_time_ms": 0,
+        "first_ts": "2026-11-26T10:25:33Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "COPY (SELECT '2026-11-26T10:20:30Z'::text AS ts, queryid, calls, rows, total_exec_time, mean_exec_time, wal_records, wal_fpi, wal_bytes, shared_blks_hit, shared_blks_read, shared_blks_dirtied, shared_blks_written, temp_blks_read, temp_blks_written, blk_read_time, blk_write_time, left(query, 1000) AS query FROM pg_stat_statements WHERE false) TO STDOUT WITH CSV HEADER"
+      },
+      {
+        "queryid": "7155397228700078217",
+        "calls": 0.0,
+        "wal_bytes": 0.0,
+        "wal_per_call": 0,
+        "total_exec_time_ms": 0.0,
+        "mean_exec_time_ms": 0,
+        "first_ts": "2026-11-26T10:25:33Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "COPY (SELECT '2026-11-26T10:20:30Z'::text AS ts, queryid, calls, rows, total_exec_time, mean_exec_time, wal_records, wal_fpi, wal_bytes, shared_blks_hit, shared_blks_read, shared_blks_dirtied, shared_blks_written, temp_blks_read, temp_blks_written, blk_read_time, blk_write_time, left(query, 1000) AS query FROM pg_stat_statements) TO STDOUT WITH CSV"
+      },
+      {
+        "queryid": "-6913634761107545848",
+        "calls": 871450.0,
+        "wal_bytes": 0.0,
+        "wal_per_call": 0.0,
+        "total_exec_time_ms": 2876.15738299779,
+        "mean_exec_time_ms": 0.0033004273142438353,
+        "first_ts": "2026-11-26T10:25:33Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "BEGIN READ WRITE"
+      },
+      {
+        "queryid": "-5938775961258176677",
+        "calls": 0.0,
+        "wal_bytes": 0.0,
+        "wal_per_call": 0,
+        "total_exec_time_ms": 0.0,
+        "mean_exec_time_ms": 0,
+        "first_ts": "2026-11-26T10:25:33Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "DROP DATABASE IF EXISTS dns_collector_partition_test"
+      },
+      {
+        "queryid": "9032373437922967157",
+        "calls": 284.0,
+        "wal_bytes": 0.0,
+        "wal_per_call": 0.0,
+        "total_exec_time_ms": 28.48994100000001,
+        "mean_exec_time_ms": 0.10031669366197186,
+        "first_ts": "2026-11-26T10:25:33Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "SELECT $1, (SELECT checkpoints_timed FROM pg_stat_bgwriter), (SELECT checkpoints_req FROM pg_stat_bgwriter), (SELECT checkpoint_write_time FROM pg_stat_bgwriter), (SELECT checkpoint_sync_time FROM pg_stat_bgwriter), (SELECT buffers_checkpoint FROM pg_stat_bgwriter), (SELECT buffers_clean FROM pg_stat_bgwriter), (SELECT buffers_backend FROM pg_stat_bgwriter), (SELECT buffers_alloc FROM pg_stat_bgwriter), (SELECT wal_records FROM pg_stat_wal), (SELECT wal_fpi FROM pg_stat_wal), (SELECT wal_bytes FROM pg_stat_wal), (SELECT wal_buffers_full FROM pg_stat_wal), (SELECT wal_write FROM pg_stat_wal), (SELECT wal_sync FROM pg_stat_wal), (SELECT blks_read FROM pg_stat_database WHERE datname=current_database()), (SELECT blks_hit FROM pg_stat_database WHERE datname=current_database()), (SELECT xact_commit FROM pg_stat_database WHERE datname=current_database()), (SELECT xact_rollback FROM pg_stat_database WHERE datname=current_d"
+      },
+      {
+        "queryid": "2064869707185898531",
+        "calls": 871422.0,
+        "wal_bytes": 0.0,
+        "wal_per_call": 0.0,
+        "total_exec_time_ms": 329.4686640004128,
+        "mean_exec_time_ms": 0.00037808164586206544,
+        "first_ts": "2026-11-26T10:25:33Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "COMMIT"
+      },
+      {
+        "queryid": "248815240133479877",
+        "calls": 0.0,
+        "wal_bytes": 0.0,
+        "wal_per_call": 0,
+        "total_exec_time_ms": 0.0,
+        "mean_exec_time_ms": 0,
+        "first_ts": "2026-11-26T10:25:33Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "COPY (SELECT '2026-11-26T10:20:30Z'::text AS ts, relname, n_live_tup, n_dead_tup, n_mod_since_analyze, n_tup_ins, n_tup_upd, n_tup_hot_upd, n_tup_del, autovacuum_count, vacuum_count, analyze_count, last_autovacuum, last_analyze FROM pg_stat_user_tables WHERE false) TO STDOUT WITH CSV HEADER"
+      },
+      {
+        "queryid": "3749380189022910195",
+        "calls": 28.0,
+        "wal_bytes": 0.0,
+        "wal_per_call": 0.0,
+        "total_exec_time_ms": 0.01045,
+        "mean_exec_time_ms": 0.0003732142857142857,
+        "first_ts": "2026-11-26T10:25:33Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "ROLLBACK"
+      },
+      {
+        "queryid": "-521112659643933393",
+        "calls": 0.0,
+        "wal_bytes": 0.0,
+        "wal_per_call": 0,
+        "total_exec_time_ms": 0.0,
+        "mean_exec_time_ms": 0,
+        "first_ts": "2026-11-26T10:25:33Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "SELECT pg_catalog.set_config($1, $2, $3)"
+      },
+      {
+        "queryid": "-7896427461374490069",
+        "calls": 0.0,
+        "wal_bytes": 0.0,
+        "wal_per_call": 0,
+        "total_exec_time_ms": 0.0,
+        "mean_exec_time_ms": 0,
+        "first_ts": "2026-11-26T10:25:33Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "COPY (SELECT '2026-11-26T10:20:30Z'::text AS ts, relname, n_live_tup, n_dead_tup, n_mod_since_analyze, n_tup_ins, n_tup_upd, n_tup_hot_upd, n_tup_del, autovacuum_count, vacuum_count, analyze_count, last_autovacuum, last_analyze FROM pg_stat_user_tables) TO STDOUT WITH CSV"
+      },
+      {
+        "queryid": "-4784460894167371912",
+        "calls": 0.0,
+        "wal_bytes": 0.0,
+        "wal_per_call": 0,
+        "total_exec_time_ms": 0.0,
+        "mean_exec_time_ms": 0,
+        "first_ts": "2026-11-26T10:30:36Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "COPY (SELECT '2026-11-26T10:25:33Z'::text AS ts, relname, n_live_tup, n_dead_tup, n_mod_since_analyze, n_tup_ins, n_tup_upd, n_tup_hot_upd, n_tup_del, autovacuum_count, vacuum_count, analyze_count, last_autovacuum, last_analyze FROM pg_stat_user_tables) TO STDOUT WITH CSV"
+      },
+      {
+        "queryid": "-8266403553555557927",
+        "calls": 0.0,
+        "wal_bytes": 0.0,
+        "wal_per_call": 0,
+        "total_exec_time_ms": 0.0,
+        "mean_exec_time_ms": 0,
+        "first_ts": "2026-11-26T10:30:36Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "COPY (SELECT '2026-11-26T10:25:33Z'::text AS ts, backend_type, object, context, reads, read_time, writes, write_time, writebacks, extends, hits, evictions, reuses, fsyncs FROM pg_stat_io) TO STDOUT WITH CSV"
+      }
+    ],
+    "top_time": [
+      {
+        "queryid": "-2292466065180069732",
+        "calls": 871398.0,
+        "wal_bytes": 5389662561.0,
+        "wal_per_call": 6185.075661178933,
+        "total_exec_time_ms": 102545.72000800086,
+        "mean_exec_time_ms": 0.11767954483255741,
+        "first_ts": "2026-11-26T10:25:33Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "INSERT INTO ip (domain_id, ip, type, time) SELECT $1, unnest($2::text[]), $3, $4::timestamp ON CONFLICT (domain_id, ip) DO UPDATE SET time = EXCLUDED.time WHERE ip.time < EXCLUDED.time - make_interval(secs => $5)"
+      },
+      {
+        "queryid": "-2889759745800607483",
+        "calls": 717000.0,
+        "wal_bytes": 302295619.0,
+        "wal_per_call": 421.6117419804742,
+        "total_exec_time_ms": 37280.060500000836,
+        "mean_exec_time_ms": 0.051994505578801725,
+        "first_ts": "2026-11-26T10:25:33Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "UPDATE domain SET resolv_count = CASE WHEN resolv_count >= max_resolv - $3 THEN CAST(max_resolv * $4 / $5 AS INTEGER) ELSE resolv_count + $6 END, last_resolv_time = $1 WHERE id = $2"
+      },
+      {
+        "queryid": "-8538667461305375314",
+        "calls": 56011.0,
+        "wal_bytes": 1212399480.0,
+        "wal_per_call": 21645.73887272143,
+        "total_exec_time_ms": 12664.91265000009,
+        "mean_exec_time_ms": 0.22611473906911303,
+        "first_ts": "2026-11-26T10:25:33Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "INSERT INTO domain_stat (domain, client_ip, rtype, timestamp) SELECT * FROM unnest($1::text[], $2::text[], $3::text[], $4::timestamp[])"
+      },
+      {
+        "queryid": "-6199310323040239320",
+        "calls": 287.0,
+        "wal_bytes": 119224840.0,
+        "wal_per_call": 415417.56097560975,
+        "total_exec_time_ms": 7953.583941000001,
+        "mean_exec_time_ms": 27.712836031358886,
+        "first_ts": "2026-11-26T10:25:33Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "SELECT COUNT(*) FROM ip"
+      },
+      {
+        "queryid": "-6913634761107545848",
+        "calls": 871450.0,
+        "wal_bytes": 0.0,
+        "wal_per_call": 0.0,
+        "total_exec_time_ms": 2876.15738299779,
+        "mean_exec_time_ms": 0.0033004273142438353,
+        "first_ts": "2026-11-26T10:25:33Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "BEGIN READ WRITE"
+      },
+      {
+        "queryid": "-3540699302104881106",
+        "calls": 717.0,
+        "wal_bytes": 220382306.0,
+        "wal_per_call": 307367.2329149233,
+        "total_exec_time_ms": 2580.9394520000033,
+        "mean_exec_time_ms": 3.599636613668066,
+        "first_ts": "2026-11-26T10:25:33Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "SELECT id, domain, time_insert, resolv_count, max_resolv, last_resolv_time, last_seen FROM domain WHERE resolv_count < max_resolv OR (resolv_count >= max_resolv AND last_resolv_time < $1) ORDER BY last_resolv_time ASC LIMIT $2"
+      },
+      {
+        "queryid": "5671446838281400468",
+        "calls": 5170.0,
+        "wal_bytes": 6630996.0,
+        "wal_per_call": 1282.5911025145067,
+        "total_exec_time_ms": 1872.9899550000023,
+        "mean_exec_time_ms": 0.362280455512573,
+        "first_ts": "2026-11-26T10:25:33Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "INSERT INTO domain (domain, time_insert, resolv_count, max_resolv, last_resolv_time, last_seen) VALUES ($1, $2, $6, $3, $4, $5) ON CONFLICT (domain) DO NOTHING RETURNING id, domain, time_insert, resolv_count, max_resolv, last_resolv_time, last_seen"
+      },
+      {
+        "queryid": "-243670337831077886",
+        "calls": 23.0,
+        "wal_bytes": 72321796.0,
+        "wal_per_call": 3144425.913043478,
+        "total_exec_time_ms": 1313.2005020000004,
+        "mean_exec_time_ms": 57.09567400000002,
+        "first_ts": "2026-11-26T11:16:02Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "DELETE FROM ip WHERE time < $1 AND domain_id IN ( SELECT id FROM domain WHERE last_seen >= $1 )"
+      },
+      {
+        "queryid": "-3392979917349033957",
+        "calls": 23.0,
+        "wal_bytes": 422896968.0,
+        "wal_per_call": 18386824.695652176,
+        "total_exec_time_ms": 1306.925881,
+        "mean_exec_time_ms": 56.82286439130434,
+        "first_ts": "2026-11-26T11:16:02Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "DELETE FROM domain_stat WHERE timestamp < $1"
+      },
+      {
+        "queryid": "-4851280328217969112",
+        "calls": 2.0,
+        "wal_bytes": 0.0,
+        "wal_per_call": 0.0,
+        "total_exec_time_ms": 809.5833339999999,
+        "mean_exec_time_ms": 404.79166699999996,
+        "first_ts": "2026-11-27T00:38:37Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "SELECT DISTINCT ip.ip, ip.type FROM ip INNER JOIN domain ON ip.domain_id = domain.id WHERE domain.domain ~ $1 ORDER BY type, ip"
+      },
+      {
+        "queryid": "-3824966847829633169",
+        "calls": 1434.0,
+        "wal_bytes": 76394501.0,
+        "wal_per_call": 53273.71059972106,
+        "total_exec_time_ms": 792.8699039999985,
+        "mean_exec_time_ms": 0.5529078828451872,
+        "first_ts": "2026-11-26T10:25:33Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "UPDATE domain d SET last_seen = v.ts FROM (SELECT * FROM unnest($1::bigint[], $2::timestamp[]) AS v(id, ts)) v WHERE d.id = v.id AND (d.last_seen IS NULL OR d.last_seen < v.ts - make_interval(secs => $3))"
+      },
+      {
+        "queryid": "-1324618930028755504",
+        "calls": 3.0,
+        "wal_bytes": 16401.0,
+        "wal_per_call": 5467.0,
+        "total_exec_time_ms": 661.94879,
+        "mean_exec_time_ms": 220.64959666666667,
+        "first_ts": "2026-11-27T00:38:37Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "SELECT DISTINCT domain FROM domain WHERE domain ~ $1 ORDER BY domain"
+      },
+      {
+        "queryid": "-282526941459313815",
+        "calls": 287.0,
+        "wal_bytes": 4517986.0,
+        "wal_per_call": 15742.11149825784,
+        "total_exec_time_ms": 499.2391079999998,
+        "mean_exec_time_ms": 1.7395090871080132,
+        "first_ts": "2026-11-26T10:25:33Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "SELECT COUNT(*) FROM domain"
+      },
+      {
+        "queryid": "2064869707185898531",
+        "calls": 871422.0,
+        "wal_bytes": 0.0,
+        "wal_per_call": 0.0,
+        "total_exec_time_ms": 329.4686640004128,
+        "mean_exec_time_ms": 0.00037808164586206544,
+        "first_ts": "2026-11-26T10:25:33Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "COMMIT"
+      },
+      {
+        "queryid": "-3203277695778702346",
+        "calls": 4572.0,
+        "wal_bytes": 57090.0,
+        "wal_per_call": 12.486876640419947,
+        "total_exec_time_ms": 84.556125,
+        "mean_exec_time_ms": 0.018494340551181102,
+        "first_ts": "2026-11-26T10:25:33Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "SELECT id, domain, time_insert, resolv_count, max_resolv, last_resolv_time, last_seen FROM domain WHERE domain = $1"
+      },
+      {
+        "queryid": "-8666136926763094110",
+        "calls": 23.0,
+        "wal_bytes": 19764960.0,
+        "wal_per_call": 859346.0869565217,
+        "total_exec_time_ms": 56.291410000000006,
+        "mean_exec_time_ms": 2.4474526086956523,
+        "first_ts": "2026-11-26T11:16:02Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "DELETE FROM ip WHERE domain_id IN ( SELECT id FROM domain WHERE last_seen IS NOT NULL AND last_seen < $1 )"
+      },
+      {
+        "queryid": "-6826981711843330272",
+        "calls": 23.0,
+        "wal_bytes": 39144.0,
+        "wal_per_call": 1701.9130434782608,
+        "total_exec_time_ms": 38.22655800000001,
+        "mean_exec_time_ms": 1.6620242608695657,
+        "first_ts": "2026-11-26T11:16:02Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "DELETE FROM domain WHERE last_seen IS NOT NULL AND last_seen < $1"
+      },
+      {
+        "queryid": "9032373437922967157",
+        "calls": 284.0,
+        "wal_bytes": 0.0,
+        "wal_per_call": 0.0,
+        "total_exec_time_ms": 28.48994100000001,
+        "mean_exec_time_ms": 0.10031669366197186,
+        "first_ts": "2026-11-26T10:25:33Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "SELECT $1, (SELECT checkpoints_timed FROM pg_stat_bgwriter), (SELECT checkpoints_req FROM pg_stat_bgwriter), (SELECT checkpoint_write_time FROM pg_stat_bgwriter), (SELECT checkpoint_sync_time FROM pg_stat_bgwriter), (SELECT buffers_checkpoint FROM pg_stat_bgwriter), (SELECT buffers_clean FROM pg_stat_bgwriter), (SELECT buffers_backend FROM pg_stat_bgwriter), (SELECT buffers_alloc FROM pg_stat_bgwriter), (SELECT wal_records FROM pg_stat_wal), (SELECT wal_fpi FROM pg_stat_wal), (SELECT wal_bytes FROM pg_stat_wal), (SELECT wal_buffers_full FROM pg_stat_wal), (SELECT wal_write FROM pg_stat_wal), (SELECT wal_sync FROM pg_stat_wal), (SELECT blks_read FROM pg_stat_database WHERE datname=current_database()), (SELECT blks_hit FROM pg_stat_database WHERE datname=current_database()), (SELECT xact_commit FROM pg_stat_database WHERE datname=current_database()), (SELECT xact_rollback FROM pg_stat_database WHERE datname=current_d"
+      },
+      {
+        "queryid": "-6734132422630324924",
+        "calls": 23.0,
+        "wal_bytes": 0.0,
+        "wal_per_call": 0.0,
+        "total_exec_time_ms": 20.956426999999998,
+        "mean_exec_time_ms": 0.9111489999999999,
+        "first_ts": "2026-11-26T11:16:02Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "SELECT child.relname, left(split_part(pg_get_expr(child.relpartbound, child.oid), $1, $2), $3) FROM pg_inherits JOIN pg_class parent ON parent.oid = inhparent JOIN pg_class child ON child.oid = inhrelid WHERE parent.relname = $4 AND parent.relnamespace = $5::regnamespace"
+      },
+      {
+        "queryid": "-5453942536926179208",
+        "calls": 23.0,
+        "wal_bytes": 0.0,
+        "wal_per_call": 0.0,
+        "total_exec_time_ms": 2.532332,
+        "mean_exec_time_ms": 0.11010139130434782,
+        "first_ts": "2026-11-26T11:16:02Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "CREATE TABLE IF NOT EXISTS \"domain_stat_2026_11\" PARTITION OF domain_stat FOR VALUES FROM ('2026-11-01') TO ('2026-12-01')"
+      }
+    ],
+    "top_calls": [
+      {
+        "queryid": "-6913634761107545848",
+        "calls": 871450.0,
+        "wal_bytes": 0.0,
+        "wal_per_call": 0.0,
+        "total_exec_time_ms": 2876.15738299779,
+        "mean_exec_time_ms": 0.0033004273142438353,
+        "first_ts": "2026-11-26T10:25:33Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "BEGIN READ WRITE"
+      },
+      {
+        "queryid": "2064869707185898531",
+        "calls": 871422.0,
+        "wal_bytes": 0.0,
+        "wal_per_call": 0.0,
+        "total_exec_time_ms": 329.4686640004128,
+        "mean_exec_time_ms": 0.00037808164586206544,
+        "first_ts": "2026-11-26T10:25:33Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "COMMIT"
+      },
+      {
+        "queryid": "-2292466065180069732",
+        "calls": 871398.0,
+        "wal_bytes": 5389662561.0,
+        "wal_per_call": 6185.075661178933,
+        "total_exec_time_ms": 102545.72000800086,
+        "mean_exec_time_ms": 0.11767954483255741,
+        "first_ts": "2026-11-26T10:25:33Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "INSERT INTO ip (domain_id, ip, type, time) SELECT $1, unnest($2::text[]), $3, $4::timestamp ON CONFLICT (domain_id, ip) DO UPDATE SET time = EXCLUDED.time WHERE ip.time < EXCLUDED.time - make_interval(secs => $5)"
+      },
+      {
+        "queryid": "-2889759745800607483",
+        "calls": 717000.0,
+        "wal_bytes": 302295619.0,
+        "wal_per_call": 421.6117419804742,
+        "total_exec_time_ms": 37280.060500000836,
+        "mean_exec_time_ms": 0.051994505578801725,
+        "first_ts": "2026-11-26T10:25:33Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "UPDATE domain SET resolv_count = CASE WHEN resolv_count >= max_resolv - $3 THEN CAST(max_resolv * $4 / $5 AS INTEGER) ELSE resolv_count + $6 END, last_resolv_time = $1 WHERE id = $2"
+      },
+      {
+        "queryid": "-8538667461305375314",
+        "calls": 56011.0,
+        "wal_bytes": 1212399480.0,
+        "wal_per_call": 21645.73887272143,
+        "total_exec_time_ms": 12664.91265000009,
+        "mean_exec_time_ms": 0.22611473906911303,
+        "first_ts": "2026-11-26T10:25:33Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "INSERT INTO domain_stat (domain, client_ip, rtype, timestamp) SELECT * FROM unnest($1::text[], $2::text[], $3::text[], $4::timestamp[])"
+      },
+      {
+        "queryid": "5671446838281400468",
+        "calls": 5170.0,
+        "wal_bytes": 6630996.0,
+        "wal_per_call": 1282.5911025145067,
+        "total_exec_time_ms": 1872.9899550000023,
+        "mean_exec_time_ms": 0.362280455512573,
+        "first_ts": "2026-11-26T10:25:33Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "INSERT INTO domain (domain, time_insert, resolv_count, max_resolv, last_resolv_time, last_seen) VALUES ($1, $2, $6, $3, $4, $5) ON CONFLICT (domain) DO NOTHING RETURNING id, domain, time_insert, resolv_count, max_resolv, last_resolv_time, last_seen"
+      },
+      {
+        "queryid": "-3203277695778702346",
+        "calls": 4572.0,
+        "wal_bytes": 57090.0,
+        "wal_per_call": 12.486876640419947,
+        "total_exec_time_ms": 84.556125,
+        "mean_exec_time_ms": 0.018494340551181102,
+        "first_ts": "2026-11-26T10:25:33Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "SELECT id, domain, time_insert, resolv_count, max_resolv, last_resolv_time, last_seen FROM domain WHERE domain = $1"
+      },
+      {
+        "queryid": "-3824966847829633169",
+        "calls": 1434.0,
+        "wal_bytes": 76394501.0,
+        "wal_per_call": 53273.71059972106,
+        "total_exec_time_ms": 792.8699039999985,
+        "mean_exec_time_ms": 0.5529078828451872,
+        "first_ts": "2026-11-26T10:25:33Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "UPDATE domain d SET last_seen = v.ts FROM (SELECT * FROM unnest($1::bigint[], $2::timestamp[]) AS v(id, ts)) v WHERE d.id = v.id AND (d.last_seen IS NULL OR d.last_seen < v.ts - make_interval(secs => $3))"
+      },
+      {
+        "queryid": "-3540699302104881106",
+        "calls": 717.0,
+        "wal_bytes": 220382306.0,
+        "wal_per_call": 307367.2329149233,
+        "total_exec_time_ms": 2580.9394520000033,
+        "mean_exec_time_ms": 3.599636613668066,
+        "first_ts": "2026-11-26T10:25:33Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "SELECT id, domain, time_insert, resolv_count, max_resolv, last_resolv_time, last_seen FROM domain WHERE resolv_count < max_resolv OR (resolv_count >= max_resolv AND last_resolv_time < $1) ORDER BY last_resolv_time ASC LIMIT $2"
+      },
+      {
+        "queryid": "-6199310323040239320",
+        "calls": 287.0,
+        "wal_bytes": 119224840.0,
+        "wal_per_call": 415417.56097560975,
+        "total_exec_time_ms": 7953.583941000001,
+        "mean_exec_time_ms": 27.712836031358886,
+        "first_ts": "2026-11-26T10:25:33Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "SELECT COUNT(*) FROM ip"
+      },
+      {
+        "queryid": "-282526941459313815",
+        "calls": 287.0,
+        "wal_bytes": 4517986.0,
+        "wal_per_call": 15742.11149825784,
+        "total_exec_time_ms": 499.2391079999998,
+        "mean_exec_time_ms": 1.7395090871080132,
+        "first_ts": "2026-11-26T10:25:33Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "SELECT COUNT(*) FROM domain"
+      },
+      {
+        "queryid": "9032373437922967157",
+        "calls": 284.0,
+        "wal_bytes": 0.0,
+        "wal_per_call": 0.0,
+        "total_exec_time_ms": 28.48994100000001,
+        "mean_exec_time_ms": 0.10031669366197186,
+        "first_ts": "2026-11-26T10:25:33Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "SELECT $1, (SELECT checkpoints_timed FROM pg_stat_bgwriter), (SELECT checkpoints_req FROM pg_stat_bgwriter), (SELECT checkpoint_write_time FROM pg_stat_bgwriter), (SELECT checkpoint_sync_time FROM pg_stat_bgwriter), (SELECT buffers_checkpoint FROM pg_stat_bgwriter), (SELECT buffers_clean FROM pg_stat_bgwriter), (SELECT buffers_backend FROM pg_stat_bgwriter), (SELECT buffers_alloc FROM pg_stat_bgwriter), (SELECT wal_records FROM pg_stat_wal), (SELECT wal_fpi FROM pg_stat_wal), (SELECT wal_bytes FROM pg_stat_wal), (SELECT wal_buffers_full FROM pg_stat_wal), (SELECT wal_write FROM pg_stat_wal), (SELECT wal_sync FROM pg_stat_wal), (SELECT blks_read FROM pg_stat_database WHERE datname=current_database()), (SELECT blks_hit FROM pg_stat_database WHERE datname=current_database()), (SELECT xact_commit FROM pg_stat_database WHERE datname=current_database()), (SELECT xact_rollback FROM pg_stat_database WHERE datname=current_d"
+      },
+      {
+        "queryid": "5497124004766184031",
+        "calls": 46.0,
+        "wal_bytes": 0.0,
+        "wal_per_call": 0.0,
+        "total_exec_time_ms": 1.883898,
+        "mean_exec_time_ms": 0.04095430434782609,
+        "first_ts": "2026-11-26T11:16:02Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "SELECT EXISTS ( SELECT $1 FROM pg_partitioned_table pt JOIN pg_class c ON c.oid = pt.partrelid WHERE c.relname = $2 AND c.relnamespace = $3::regnamespace )"
+      },
+      {
+        "queryid": "3749380189022910195",
+        "calls": 28.0,
+        "wal_bytes": 0.0,
+        "wal_per_call": 0.0,
+        "total_exec_time_ms": 0.01045,
+        "mean_exec_time_ms": 0.0003732142857142857,
+        "first_ts": "2026-11-26T10:25:33Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "ROLLBACK"
+      },
+      {
+        "queryid": "2185771500933635388",
+        "calls": 23.0,
+        "wal_bytes": 0.0,
+        "wal_per_call": 0.0,
+        "total_exec_time_ms": 1.112696,
+        "mean_exec_time_ms": 0.04837808695652174,
+        "first_ts": "2026-11-26T11:16:02Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "CREATE TABLE IF NOT EXISTS \"domain_stat_2027_01\" PARTITION OF domain_stat FOR VALUES FROM ('2027-01-01') TO ('2027-02-01')"
+      },
+      {
+        "queryid": "-6826981711843330272",
+        "calls": 23.0,
+        "wal_bytes": 39144.0,
+        "wal_per_call": 1701.9130434782608,
+        "total_exec_time_ms": 38.22655800000001,
+        "mean_exec_time_ms": 1.6620242608695657,
+        "first_ts": "2026-11-26T11:16:02Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "DELETE FROM domain WHERE last_seen IS NOT NULL AND last_seen < $1"
+      },
+      {
+        "queryid": "-243670337831077886",
+        "calls": 23.0,
+        "wal_bytes": 72321796.0,
+        "wal_per_call": 3144425.913043478,
+        "total_exec_time_ms": 1313.2005020000004,
+        "mean_exec_time_ms": 57.09567400000002,
+        "first_ts": "2026-11-26T11:16:02Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "DELETE FROM ip WHERE time < $1 AND domain_id IN ( SELECT id FROM domain WHERE last_seen >= $1 )"
+      },
+      {
+        "queryid": "-3392979917349033957",
+        "calls": 23.0,
+        "wal_bytes": 422896968.0,
+        "wal_per_call": 18386824.695652176,
+        "total_exec_time_ms": 1306.925881,
+        "mean_exec_time_ms": 56.82286439130434,
+        "first_ts": "2026-11-26T11:16:02Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "DELETE FROM domain_stat WHERE timestamp < $1"
+      },
+      {
+        "queryid": "4098579946564167131",
+        "calls": 23.0,
+        "wal_bytes": 0.0,
+        "wal_per_call": 0.0,
+        "total_exec_time_ms": 1.112013,
+        "mean_exec_time_ms": 0.04834839130434782,
+        "first_ts": "2026-11-26T11:16:02Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "CREATE TABLE IF NOT EXISTS \"domain_stat_2027_02\" PARTITION OF domain_stat FOR VALUES FROM ('2027-02-01') TO ('2027-03-01')"
+      },
+      {
+        "queryid": "-5453942536926179208",
+        "calls": 23.0,
+        "wal_bytes": 0.0,
+        "wal_per_call": 0.0,
+        "total_exec_time_ms": 2.532332,
+        "mean_exec_time_ms": 0.11010139130434782,
+        "first_ts": "2026-11-26T11:16:02Z",
+        "last_ts": "2026-11-27T10:19:06Z",
+        "query": "CREATE TABLE IF NOT EXISTS \"domain_stat_2026_11\" PARTITION OF domain_stat FOR VALUES FROM ('2026-11-01') TO ('2026-12-01')"
+      }
+    ]
+  },
+  "metrics": {
+    "dns_server_messages_received_total{status=\"valid\"}": {
+      "first": 1481.0,
+      "last": 514148.0,
+      "delta": 512667.0,
+      "per_day": 513165.91130265535
+    },
+    "dns_server_domains_received_total{rtype=\"cache\"}": {
+      "first": 545.0,
+      "last": 237990.0,
+      "delta": 237445.0,
+      "per_day": 237676.07396079518
+    },
+    "dns_server_domains_received_total{rtype=\"reply\"}": {
+      "first": 935.0,
+      "last": 276157.0,
+      "delta": 275222.0,
+      "per_day": 275489.83734186017
+    },
+    "dns_server_new_domains_total": {
+      "first": 1.0,
+      "last": 600.0,
+      "delta": 599.0,
+      "per_day": 599.5829278465175
+    },
+    "dns_server_processing_duration_seconds_sum": {
+      "first": 1.823258884000002,
+      "last": 21.462202825000773,
+      "delta": 19.638943941000772,
+      "per_day": 19.658055939831165
+    },
+    "dns_resolver_domains_processed_total{status=\"success\"}": {
+      "first": 2714.0,
+      "last": 656105.0,
+      "delta": 653391.0,
+      "per_day": 654026.8594466844
+    },
+    "dns_resolver_domains_processed_total{status=\"no_results\"}": {
+      "first": 286.0,
+      "last": 65867.0,
+      "delta": 65581.0,
+      "per_day": 65644.82135409427
+    },
+    "dns_resolver_lookups_total{ip_version=\"ipv4\",status=\"success\"}": {
+      "first": 2711.0,
+      "last": 653792.0,
+      "delta": 651081.0,
+      "per_day": 651714.611427777
+    },
+    "dns_resolver_lookups_total{ip_version=\"ipv4\",status=\"error\"}": {
+      "first": 289.0,
+      "last": 68208.0,
+      "delta": 67919.0,
+      "per_day": 67985.09662171555
+    },
+    "dns_resolver_lookups_total{ip_version=\"ipv6\",status=\"success\"}": {
+      "first": 936.0,
+      "last": 223682.0,
+      "delta": 222746.0,
+      "per_day": 222962.76935909915
+    },
+    "dns_resolver_lookups_total{ip_version=\"ipv6\",status=\"error\"}": {
+      "first": 2064.0,
+      "last": 498318.0,
+      "delta": 496254.0,
+      "per_day": 496736.9386903934
+    },
+    "dns_cleanup_runs_total": {
+      "first": 1.0,
+      "last": 25.0,
+      "delta": 24.0,
+      "per_day": 24.023356040595026
+    },
+    "dns_cleanup_stats_deleted_total": {
+      "first": 16132.0,
+      "last": 433756.0,
+      "delta": 417624.0,
+      "per_day": 418030.418462394
+    },
+    "dns_cleanup_domains_deleted_total": {
+      "first": 3.0,
+      "last": 232.0,
+      "delta": 229.0,
+      "per_day": 229.22285555401083
+    },
+    "dns_cleanup_ips_deleted_total": {
+      "first": 616.0,
+      "last": 29320.0,
+      "delta": 28704.0,
+      "per_day": 28731.93382455165
+    },
+    "dns_cleanup_domain_ips_deleted_total": {
+      "first": 2988.0,
+      "last": 14407.0,
+      "delta": 11419.0,
+      "per_day": 11430.11260948144
+    },
+    "dns_db_domains_total": {
+      "first": 16298.0,
+      "last": 16665.0,
+      "delta": 367.0,
+      "per_day": 367.35715278743226
+    },
+    "dns_db_ips_total": {
+      "first": 444058.0,
+      "last": 444178.0,
+      "delta": 120.0,
+      "per_day": 120.11678020297512
+    },
+    "process_cpu_seconds_total": {
+      "first": 3.31,
+      "last": 847.21,
+      "delta": 843.9000000000001,
+      "per_day": 844.7212567774226
+    },
+    "process_resident_memory_bytes": {
+      "first": 16506880.0,
+      "last": 20131840.0,
+      "delta": 3624960.0,
+      "per_day": 3628487.6963714724
+    },
+    "avg_processing_ms": 0.03830740800753856
+  }
+}
