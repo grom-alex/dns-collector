@@ -4,6 +4,17 @@ All notable changes to DNS Collector will be documented in this file.
 
 ## [Unreleased]
 
+## [2.9.4] - 2026-11-26
+
+### Fixed
+
+- Reverted the single-statement IP upsert from 2.9.3: `INSERT ... ON CONFLICT DO UPDATE` generated **5.39 GB WAL/day** versus ~1.3 GB for the previous `INSERT ... DO NOTHING` + conditional `UPDATE` pair. Restored the two-statement form.
+
+### Docker Images
+
+- `registry.gromas.ru/apps/dns-collector/dns-collector:2.9.4`
+- `registry.gromas.ru/apps/dns-collector/web-api:2.9.4`
+
 ## [2.9.3] - 2026-11-26
 
 ### Changed
