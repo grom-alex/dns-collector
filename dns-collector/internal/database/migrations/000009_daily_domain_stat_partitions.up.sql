@@ -1,3 +1,5 @@
+SET statement_timeout = 0;
+SET lock_timeout = 0;
 -- Convert domain_stat from monthly to daily partitions.
 -- Retention drops whole daily partitions; only the partial oldest day is deleted.
 CREATE TABLE domain_stat_daily (

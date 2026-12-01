@@ -422,7 +422,7 @@ func (db *Database) InsertDomainStat(domain, clientIP, rtype string) error {
 }
 
 // DeleteOldStats deletes statistics records older than the specified number of days.
-// For a partitioned domain_stat it first drops whole old monthly partitions,
+// For a partitioned domain_stat it first drops whole old daily partitions,
 // then deletes the remaining tail rows from the oldest retained partition.
 func (db *Database) DeleteOldStats(retentionDays int) (int64, error) {
 	cutoffTime := time.Now().AddDate(0, 0, -retentionDays)

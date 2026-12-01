@@ -10,6 +10,7 @@ All notable changes to DNS Collector will be documented in this file.
 
 - `domain_stat` now uses daily partitions instead of monthly. With `stats_days=7`, retention drops whole daily partitions instead of issuing ~392k DELETEs/day; only the partial oldest day is deleted.
 - `EnsureDomainStatPartitions` creates 7 days ahead at startup/cleanup.
+- Migration/rollback runbook: [docs/DAILY_PARTITION_MIGRATION.md](docs/DAILY_PARTITION_MIGRATION.md).
 
 ### Docker Images
 

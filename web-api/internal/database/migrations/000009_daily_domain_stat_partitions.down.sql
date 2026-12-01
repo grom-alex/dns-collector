@@ -1,3 +1,5 @@
+SET statement_timeout = 0;
+SET lock_timeout = 0;
 -- Convert daily domain_stat back to monthly partitions.
 CREATE TABLE domain_stat_monthly (
     id BIGSERIAL,

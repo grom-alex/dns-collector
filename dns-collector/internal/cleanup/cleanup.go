@@ -78,7 +78,7 @@ func (s *Service) cleanup() {
 		m.CleanupRuns.Inc()
 	})
 
-	// Keep current and next monthly partitions available before retention.
+	// Keep current and next daily partitions available before retention.
 	if err := s.db.EnsureDomainStatPartitions(time.Now(), 7); err != nil {
 		log.Printf("Error ensuring domain_stat partitions: %v", err)
 	}
