@@ -4,6 +4,17 @@ All notable changes to DNS Collector will be documented in this file.
 
 ## [Unreleased]
 
+## [2.9.5] - 2026-12-01
+
+### Fixed
+
+- Prevented `ip_domain_id_fkey` violations when cleanup deletes a domain between resolver selection and IP upsert: `UpsertIPs` now inserts only if the domain still exists. Observed 63 rejected upserts since 2.9.4; 17 occurred immediately after the 1 Dec cleanup deleted 308 domains.
+
+### Docker Images
+
+- `registry.gromas.ru/apps/dns-collector/dns-collector:2.9.5`
+- `registry.gromas.ru/apps/dns-collector/web-api:2.9.5`
+
 ## [2.9.4] - 2026-11-26
 
 ### Fixed
