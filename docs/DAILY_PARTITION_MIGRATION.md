@@ -31,8 +31,10 @@ It copies every row, rebuilds the `(timestamp)` index, and drops the old monthly
    docker compose up -d dns-collector
    ```
 
-   Wait until the collector is healthy and migration 9 is complete, then start web-api
-   to avoid a second migrator racing the advisory lock:
+   Wait for migration 9 to finish — the collector has no healthcheck, so poll
+   `SELECT version, dirty FROM schema_migrations` until `9|f`, or wait for
+   `docker compose logs dns-collector` to show `Migrations completed successfully`.
+   Then start web-api to avoid a second migrator racing the advisory lock:
 
    ```bash
    docker compose up -d web-api
@@ -87,7 +89,8 @@ It runs with timeouts disabled; it is another full copy. Keep writers stopped un
    ```bash
    # Example with a one-off migrator that has 000009 in its path:
    # migrate -path ./migrations -database "$DATABASE_URL" down 1
-   # Or execute 000009_daily_domain_stat_partitions.down.sql with psql as dns_collector.
+   # Or execute the down SQL as one transaction:
+   # psql -1 -f 000009_daily_domain_stat_partitions.down.sql
    ```
 
 3. Verify `schema_migrations=8|f`, row count, and monthly partition names.
@@ -109,4 +112,6 @@ schema is not in the expected v8 shape.
 - A daily partition is dropped only when its upper bound is <= retention cutoff;
   the partial oldest day is removed by `DELETE`.
 - `EnsureDomainStatPartitions` creates today + 7 days at startup/cleanup.
+- Partition names use the container's `TZ`; compose defaults to UTC. If `TZ` is overridden,
+  adjust the today's-partition check accordingly.
 - More than 7 days of downtime without partitions means INSERTs fail until Ensure runs.
