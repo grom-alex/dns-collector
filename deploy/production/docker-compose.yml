@@ -2,7 +2,7 @@ version: '3.8'
 
 services:
   postgres:
-    image: postgres:16-alpine
+    image: postgres:16.11-alpine
     container_name: dns-collector-postgres
 
     # pg_stat_statements + track_io_timing for query/IO profiling.
