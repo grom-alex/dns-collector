@@ -478,9 +478,9 @@ func (db *Database) isDomainStatPartitioned() (bool, error) {
 	return partitioned, nil
 }
 
-// EnsureDomainStatPartitions creates the current and next months' partitions.
+// EnsureDomainStatPartitions creates the current and next days' partitions.
 // It is a no-op for a non-partitioned table (old schema).
-func (db *Database) EnsureDomainStatPartitions(now time.Time, monthsAhead int) error {
+func (db *Database) EnsureDomainStatPartitions(now time.Time, daysAhead int) error {
 	partitioned, err := db.isDomainStatPartitioned()
 	if err != nil {
 		return err
@@ -488,14 +488,14 @@ func (db *Database) EnsureDomainStatPartitions(now time.Time, monthsAhead int) e
 	if !partitioned {
 		return nil
 	}
-	if monthsAhead < 0 {
-		monthsAhead = 0
+	if daysAhead < 0 {
+		daysAhead = 0
 	}
 
-	for i := 0; i <= monthsAhead; i++ {
-		start := time.Date(now.Year(), now.Month(), 1, 0, 0, 0, 0, time.UTC).AddDate(0, i, 0)
-		end := start.AddDate(0, 1, 0)
-		name := "domain_stat_" + start.Format("2006_01")
+	for i := 0; i <= daysAhead; i++ {
+		start := time.Date(now.Year(), now.Month(), now.Day(), 0, 0, 0, 0, time.UTC).AddDate(0, 0, i)
+		end := start.AddDate(0, 0, 1)
+		name := "domain_stat_" + start.Format("2006_01_02")
 		ddl := fmt.Sprintf(
 			`CREATE TABLE IF NOT EXISTS %s PARTITION OF domain_stat FOR VALUES FROM ('%s') TO ('%s')`,
 			pq.QuoteIdentifier(name), start.Format("2006-01-02"), end.Format("2006-01-02"),

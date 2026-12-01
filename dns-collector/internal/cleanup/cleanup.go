@@ -36,7 +36,7 @@ func NewService(cfg *config.Config, db *database.Database, m *metrics.Registry) 
 func (s *Service) Start() {
 	log.Printf("Starting cleanup service (stats retention: %d days, IP TTL: %d days, domain TTL: %d days)", s.retentionDays, s.ipTTLDays, s.domainTTLDays)
 
-	if err := s.db.EnsureDomainStatPartitions(time.Now(), 3); err != nil {
+	if err := s.db.EnsureDomainStatPartitions(time.Now(), 7); err != nil {
 		log.Printf("Error ensuring domain_stat partitions: %v", err)
 	}
 
@@ -79,7 +79,7 @@ func (s *Service) cleanup() {
 	})
 
 	// Keep current and next monthly partitions available before retention.
-	if err := s.db.EnsureDomainStatPartitions(time.Now(), 3); err != nil {
+	if err := s.db.EnsureDomainStatPartitions(time.Now(), 7); err != nil {
 		log.Printf("Error ensuring domain_stat partitions: %v", err)
 	}
 
