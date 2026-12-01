@@ -4,6 +4,17 @@ All notable changes to DNS Collector will be documented in this file.
 
 ## [Unreleased]
 
+## [2.9.6] - 2026-12-01
+
+### Changed
+
+- Dropped the unused `(domain, timestamp)` index on `domain_stat` (301 MB, 0 scans). Default stats/export sorting uses the `timestamp` index; the Domain sort remains available but is slower on large rare exports.
+
+### Docker Images
+
+- `registry.gromas.ru/apps/dns-collector/dns-collector:2.9.6`
+- `registry.gromas.ru/apps/dns-collector/web-api:2.9.6`
+
 ## [2.9.5] - 2026-12-01
 
 ### Fixed
