@@ -2,7 +2,7 @@ version: '3.8'
 
 services:
   postgres:
-    image: postgres:16-alpine
+    image: postgres:16.11-alpine
     container_name: dns-collector-postgres
 
     # pg_stat_statements + track_io_timing for query/IO profiling.
@@ -19,6 +19,14 @@ services:
       - pg_stat_statements.save=on
       - -c
       - track_io_timing=on
+      # Write-path tuning. shared_buffers stays 128MB because the container
+      # memory limit is 1G; raising it needs a separate memory review.
+      - -c
+      - wal_compression=lz4
+      - -c
+      - checkpoint_timeout=15min
+      - -c
+      - max_wal_size=4GB
 
     ports:
       - "5432:5432"
@@ -57,7 +65,7 @@ services:
       start_period: 10s
 
   dns-collector:
-    image: registry.gromas.ru/apps/dns-collector/dns-collector:2.9.6
+    image: registry.gromas.ru/apps/dns-collector/dns-collector:2.9.7
     pull_policy: always
     container_name: dns-collector
 
@@ -96,7 +104,7 @@ services:
         max-file: "5"
 
   web-api:
-    image: registry.gromas.ru/apps/dns-collector/web-api:2.9.6
+    image: registry.gromas.ru/apps/dns-collector/web-api:2.9.7
     pull_policy: always
     container_name: dns-collector-webapi
 

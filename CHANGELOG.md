@@ -4,6 +4,18 @@ All notable changes to DNS Collector will be documented in this file.
 
 ## [Unreleased]
 
+## [2.9.7] - 2026-12-01
+
+### Changed
+
+- PostgreSQL write tuning: `wal_compression=lz4`, `checkpoint_timeout=15min`, `max_wal_size=4GB`.
+- `shared_buffers` intentionally left at 128MB because the PostgreSQL container memory limit is 1G; raising it requires a separate memory review.
+
+### Docker Images
+
+- `registry.gromas.ru/apps/dns-collector/dns-collector:2.9.7`
+- `registry.gromas.ru/apps/dns-collector/web-api:2.9.7`
+
 ## [2.9.6] - 2026-12-01
 
 ### Changed

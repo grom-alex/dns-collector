@@ -4,14 +4,14 @@ Production-ready configuration for DNS Collector system.
 
 ## Version
 
-**v2.9.6** — текущий production-релиз.
+**v2.9.7** — текущий production-релиз.
 
 Порядок релиза, публикации образов и отката: [../../CONTRIBUTING.md](../../CONTRIBUTING.md#6-версии-релиз-публикация).
 
 ## Docker Images
 
-- `registry.gromas.ru/apps/dns-collector/dns-collector:2.9.6`
-- `registry.gromas.ru/apps/dns-collector/web-api:2.9.6`
+- `registry.gromas.ru/apps/dns-collector/dns-collector:2.9.7`
+- `registry.gromas.ru/apps/dns-collector/web-api:2.9.7`
 
 ## Quick Start
 
