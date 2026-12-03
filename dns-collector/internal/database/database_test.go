@@ -642,7 +642,7 @@ func TestUpsertIPs(t *testing.T) {
 
 	database := &Database{DB: db}
 	mock.ExpectBegin()
-	mock.ExpectExec("INSERT INTO ip").
+	mock.ExpectExec("(?s)INSERT INTO ip.*NOT EXISTS").
 		WithArgs(int64(1), sqlmock.AnyArg(), "ipv4", sqlmock.AnyArg()).
 		WillReturnResult(sqlmock.NewResult(0, 1))
 	mock.ExpectExec("UPDATE ip").

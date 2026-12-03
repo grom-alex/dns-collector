@@ -4,6 +4,17 @@ All notable changes to DNS Collector will be documented in this file.
 
 ## [Unreleased]
 
+## [2.9.9] - 2026-12-03
+
+### Changed
+
+- `UpsertIPs` now inserts only IPs that are not already present, avoiding speculative-insert WAL for existing rows. The conditional `UPDATE` refresh remains unchanged; all `domain_stat` rows are still written.
+
+### Docker Images
+
+- `registry.gromas.ru/apps/dns-collector/dns-collector:2.9.9`
+- `registry.gromas.ru/apps/dns-collector/web-api:2.9.9`
+
 ## [2.9.7] - 2026-12-01
 
 ### Changed

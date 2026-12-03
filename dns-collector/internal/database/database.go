@@ -340,9 +340,14 @@ func (db *Database) UpsertIPs(domainID int64, ipType string, ips []string, refre
 	now := time.Now()
 	if _, err := tx.Exec(
 		`INSERT INTO ip (domain_id, ip, type, time)
-		 SELECT d.id, unnest($2::text[]), $3, $4::timestamp
+		 SELECT d.id, v.ip, $3, $4::timestamp
 		 FROM domain d
+		 CROSS JOIN unnest($2::text[]) AS v(ip)
 		 WHERE d.id = $1
+		   AND NOT EXISTS (
+		       SELECT 1 FROM ip i
+		       WHERE i.domain_id = d.id AND i.ip = v.ip
+		   )
 		 ON CONFLICT (domain_id, ip) DO NOTHING`,
 		domainID, pq.Array(ips), ipType, now,
 	); err != nil {
