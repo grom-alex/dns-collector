@@ -85,7 +85,6 @@ dns-collector/                          # repository root
 │   ├── DB_MONITORING_REPORT_2.9.3.md   # 2.9.3 regression analysis (IP upsert)
 │   ├── DB_MONITORING_REPORT_2.9.4.md   # final 24h after partition + IP revert
 │   ├── IP_FK_RACE.md                   # ip_domain_id_fkey race analysis/fix
-│   ├── DAILY_PARTITION_MIGRATION.md    # daily partition migration runbook
 │   └── baseline/
 │       ├── 2026-11-23/                 # baseline raw metrics
 │       ├── 2026-11-24/                 # pre-optimization 24h raw metrics
