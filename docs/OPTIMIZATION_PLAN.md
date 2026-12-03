@@ -234,7 +234,7 @@ HOT-update возможен, только если **ни один индекс�
 
 ### Этап 3. Партиционирование `domain_stat` (3 дня)
 
-**Статус 2.9.8:** переход на **дневные** партиции (`000009`), `EnsureDomainStatPartitions` создаёт 7 дней вперёд, retention дропает дневные партиции; индекс `(domain,timestamp)` удалён в 2.9.6. Основание — [DB_MONITORING_REPORT_2.9.4.md](DB_MONITORING_REPORT_2.9.4.md) и разбор записи. Остаток — `INSERT domain_stat` WAL и PostgreSQL-тюнинг; см. текущий план.
+**Статус 2.9.4:** месячные партиции работают, БД **1 205 MB**, WAL **3,79 GB/сутки**, `sdb1` **17,08 GB/сутки**, checkpoint **65,6%**, HOT `domain`/`ip` **100%**. Остаток — `INSERT domain_stat` 1,12 GB WAL и индекс `(domain,timestamp)` 301 MB с 0 scan; следующий шаг — удалить его и повторно замерить. Подробности — [DB_MONITORING_REPORT_2.9.4.md](DB_MONITORING_REPORT_2.9.4.md).
 
 
 - [ ] Создать партиционированную таблицу по месяцам (или дням) с `PRIMARY KEY (id, timestamp)`.
